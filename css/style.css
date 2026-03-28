@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ .main-home{
+    background-color: #675b2c;
+} 
+
+/*  start styling of header home section */
+.carousel-inner .fatma{
+    bottom: 40%;
+}
+
+.carousel-indicators li{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.navbar-home{
+    position: fixed;
+    left: 0;
+    margin: 0;
+    width: 100%;
+    z-index: 9999999999999999999999999999999;
+}
+.navbar-home img{
+    width: 100px;
+}
+
+/*  start styling of header home section */
